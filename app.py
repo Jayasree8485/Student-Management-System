@@ -1,4 +1,5 @@
 
+print("Welcome to Student Management System")
 students = []
 
 while True:
